@@ -21,3 +21,8 @@ Hlavní stránka: https://ucimeonline.cz
 ## Pomoc s obsahem
 * [Základní školy](zakladni_skoly)
 * [Střední školy](stredni_skoly)
+
+## GDPR
+
+* [Souhlas zákonného zástupce](https://docs.google.com/document/d/18Wfes921pORz2XH2D3EFL444k_zAZ1ZWskAoMYT9IS4/edit) (Google docs)
+* [GDPR vs. online vzdělávání](https://docs.google.com/document/d/1-hxyEgYBJimpOk0sH2xQAxfNYGTEEh5eUQx-Uj14uFA/edit) (Google docs)
