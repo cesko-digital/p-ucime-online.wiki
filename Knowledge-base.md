@@ -22,6 +22,9 @@ Hlavní stránka: https://ucimeonline.cz
 * [Základní školy](zakladni-skoly)
 * [Střední školy](stredni-skoly)
 
+## Další zdroje
+* [Webinář digitálních lektorů](https://digitalnilektori.cz/webinar (Webinář)
+
 ## GDPR
 
 * [Souhlas zákonného zástupce](https://docs.google.com/document/d/18Wfes921pORz2XH2D3EFL444k_zAZ1ZWskAoMYT9IS4/edit) (Google docs)
