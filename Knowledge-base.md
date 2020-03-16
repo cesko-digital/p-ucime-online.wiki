@@ -4,7 +4,8 @@ Hlavní stránka: https://ucimeonline.cz
 
 ## Komunikace
 * Slack [cesko.digital](https://slack.cesko.digital/), kanály ~~`#p-skola-online`~~ -> `p-ucime-online` a `#p-skola-online-gug`
-* Google Meet - každý den 19 hod https://meet.google.com/kdd-ueed-ono
+* Google Meet - každý den 19 hod link na `#p-ucime-online`
+* [Trello](https://trello.com/b/EgJhLNgr/u%C4%8D%C3%ADme-online-popt%C3%A1vky)
 * [Motivační dopis ředitelům a zřizovatelům](https://docs.google.com/document/d/12e-mpfJgZnIIj0nevU0Lok0A2TGfZAFNQM0Cg34haOM/edit) (v procesu)
 
 ## Onboarding nových škol
