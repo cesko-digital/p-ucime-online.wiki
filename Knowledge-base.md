@@ -23,7 +23,7 @@ Hlavní stránka: https://ucimeonline.cz
 * [Střední školy](stredni-skoly)
 
 ## Další zdroje
-* [Webinář digitálních lektorů](https://digitalnilektori.cz/webinar (Webinář)
+* [Webinář digitálních lektorů](https://digitalnilektori.cz/webinar) (Webinář)
 
 ## GDPR
 
