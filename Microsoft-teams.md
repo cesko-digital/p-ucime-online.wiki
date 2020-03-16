@@ -1,0 +1,1 @@
+* [Jak pracovat s MS Teams z pohledu studenta](https://www.youtube.com/watch?v=suIwA2dvxD4&feature=youtu.be) (Video)
