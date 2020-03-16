@@ -1,8 +1,9 @@
 [Dočasná knowledge base](https://github.com/covid19cz/p-skola-online/wiki/Knowledge_base)
+
 Hlavní stránka: https://ucimeonline.cz
 
 ## Komunikace
-* Slack cesko.digital, kanály `#p-skola-online` a `#p-skola-online-gug`
+* Slack [cesko.digital](https://slack.cesko.digital/), kanály `#p-skola-online` a `#p-skola-online-gug`
 * Google Meet - každý den 19 hod
 * [Motivační dopis ředitelům a zřizovatelům](https://docs.google.com/document/d/12e-mpfJgZnIIj0nevU0Lok0A2TGfZAFNQM0Cg34haOM/edit) (v procesu)
 
@@ -10,7 +11,7 @@ Hlavní stránka: https://ucimeonline.cz
 
 * [Formulář pro registgraci nové školy](https://docs.google.com/forms/d/1rYHC0T9QhuKZcXgL65qdIFgWi0w9gMurmms1XwSyI-s/viewform?hl=cz&edit_requested=true)
 * [Dashboard s přehledem stavu](https://docs.google.com/forms/d/1rYHC0T9QhuKZcXgL65qdIFgWi0w9gMurmms1XwSyI-s/viewform?hl=cz&edit_requested=true)
-* Přebírání ticketů: Slack cesko.digital, kanál `#p-skola-online-gug`
+* Přebírání ticketů: Slack [cesko.digital](https://slack.cesko.digital/), kanál `#p-skola-online-gug`
 
 ## Technická pomoc
 
