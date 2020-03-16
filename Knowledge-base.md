@@ -15,12 +15,12 @@ Hlavní stránka: https://ucimeonline.cz
 
 ## Technická pomoc
 
-* [Google a Gsuite](google_gsuite)
-* [Microsoft a Teams](microsoft_teams)
+* [Google a Gsuite](google-gsuite)
+* [Microsoft a Teams](microsoft-teams)
 
 ## Pomoc s obsahem
-* [Základní školy](zakladni_skoly)
-* [Střední školy](stredni_skoly)
+* [Základní školy](zakladni-skoly)
+* [Střední školy](stredni-skoly)
 
 ## GDPR
 
