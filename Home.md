@@ -1,1 +1,1 @@
-* [Knowledge base](Knowledge_base)
+* [Knowledge base](Knowledge-base)
