@@ -15,8 +15,10 @@
 Úkoly specifické pro G Suite
 
 - [ ] Ověřená doména
-- [ ]
+- [ ] ...
 
 ## MS Teams 
 
 Úkoly specifické pro MS Teams
+
+- [ ] ...
