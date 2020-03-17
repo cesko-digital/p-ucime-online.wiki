@@ -3,7 +3,7 @@
 Hlavní stránka: https://ucimeonline.cz
 
 Schema použitých nástrojů (více v textu)
-![Schema zapojení](images/p-ucime-online-infrastructure.png)
+![Schema zapojení](images/p-skola-online-infrastruktura.png)
 
 
 
