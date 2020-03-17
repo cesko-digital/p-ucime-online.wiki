@@ -2,10 +2,7 @@
 
 Hlavní stránka: https://ucimeonline.cz
 
-Schema použitých nástrojů (více v textu)
 ![Schema zapojení](images/p-skola-online-infrastruktura.png)
-
-
 
 ## Komunikace dobrovolníků
 * Slack [cesko.digital](https://slack.cesko.digital/), kanály ~~`#p-skola-online`~~ -> `p-ucime-online` a `#p-skola-online-gug`
