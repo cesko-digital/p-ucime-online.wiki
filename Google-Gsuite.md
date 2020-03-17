@@ -4,6 +4,7 @@ Cíl: Škola, ideálně včetně e-mailů, přejde se svoji doménou např. `sko
 
 * [Instalace Gsuite](https://docs.google.com/document/d/1k2AuyqR_YWwGbQocFw29PQL2XYzS96KtYQQkhVfZ_3A/edit#heading=h.l1sfpcwq69oj) (Google docs)
 * [Nastavení Gsuite](https://docs.google.com/document/d/1XgZJCyfEtt-Mh2X_eca_fQN82LY_FUWRzlFQmHyPTk8/edit) (Google docs)
+* [Tabulka pro rychlé ověření](https://docs.google.com/spreadsheets/d/1Q5bnXPTSh9lTvxt1PBqwfwXyozlcINBTyuTV8BwWQ80/edit#gid=0) - přidávejte školy, u kterých potřebujete urgentní ověření na straně Googlu
 
 **POZNÁMKA:** tyto dva dokumenty se nejspíš budou mergovat do jednoho
 
