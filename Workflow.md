@@ -10,6 +10,6 @@ Karty členíme do sloupců podle svatu:
 
 3. **Řešení technických požadavků** - v tomto sloupci je karta, dokud se nedotáhnou všechnty technické požadavky na rozchození SW.  Řešitel do karty stručně napíše, co všechno se škole dodalo. Pokud je následujícím požadavkem školení, kartu přesune do  sloupce "**Potřeba školení**", kde si ji někdo ze školícího týmu převezme. Pokud školení není potřeba a nezůstalo nic otevřeného = karta se přesouvá do "**HOTOVO**"
 
-4. **Potřeba školení (k přiřazení)** - fronta karet, které si musi školící dobrovolníci rozebrat. Řešitel se přiřadí ke kartě a  podle informaci v kartě se domluví se školou, jak školení nebo konzultace proběhne. Výsledek zapíše do karty a přesune ji do "**Školení uživatelů**"
+4. **Potřeba školení (k přiřazení)** - fronta karet, které si musi školící dobrovolníci rozebrat. Řešitel se přiřadí ke kartě a  podle informaci v kartě se domluví se školou, jak školení nebo konzultace proběhne. Výsledek zapíše do karty a přesune ji do "**Řešení školení uživatelů**"
 
-5. **Školení uživatelů** - v tomto sloupci je karta než proběhnou dohodnutá školení, jakmile je všechno splněno, karta se přesouvá do sloupce "**HOTOVO**"
+5. **Řešení školení uživatelů** - v tomto sloupci je karta než proběhnou dohodnutá školení, jakmile je všechno splněno, karta se přesouvá do sloupce "**HOTOVO**"
