@@ -2,6 +2,11 @@
 
 Hlavní stránka: https://ucimeonline.cz
 
+Schema použitých nástrojů (více v textu)
+![Schema zapojení](images/p-ucime-online-infrastructure.png)
+
+
+
 ## Komunikace dobrovolníků
 * Slack [cesko.digital](https://slack.cesko.digital/), kanály ~~`#p-skola-online`~~ -> `p-ucime-online` a `#p-skola-online-gug`
 * Google Meet - každý den 19 hod link na `#p-ucime-online`
