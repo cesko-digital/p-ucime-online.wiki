@@ -7,6 +7,10 @@ Cíl: Škola, ideálně včetně e-mailů, přejde se svoji doménou např. `sko
 
 **POZNÁMKA:** tyto dva dokumenty se nejspíš budou mergovat do jednoho
 
+## Webináře české Google User Group (GUG.cz)
+
+* [Pomáháme online #1 - Diskuze o práci na dálku a použitelných technologiích](https://www.youtube.com/watch?v=NJsCFZnLoac&feature=youtu.be&fbclid=IwAR12gBkAdumSrtcTplo9T4BV1IHYz2gG_1JISnanHw9pd4HZ1VF6PBvCQDw)
+
 ## Google služby na soukromém účtu učitele
 Zatím bez zvláštního dokumentu, pouze zkušenosti:
 
