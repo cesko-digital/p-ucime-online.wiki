@@ -1,5 +1,7 @@
 K organizace poptávek po podpoře používáme službu [Trello](https://trello.com/b/EgJhLNgr/u%C4%8D%C3%ADme-online-popt%C3%A1vky) - karty jednotlivých případů lze ručně "stěhovat" do jednotlivých sloupců podle stavu a přidávat k nim další komentáře.
 
+![Trello náhled](images/trello.png)
+
 Karty členíme do sloupců podle svatu:
 
 1. **Nové poptávky (k přiřazení)**  -  sem automaticky padají nové požavky z [formuláře](https://docs.google.com/forms/d/e/1FAIpQLSfEF7WHQkDQwUUsq9r2guErr6Jf_r7tqJIdEf7C0FAKVEp2-A/viewform?hl=cz).  Dobrovolnik si kartu převezme, přiřadí se ke kartě a posune kartu do "**Zpětné kontaktování školy**".
