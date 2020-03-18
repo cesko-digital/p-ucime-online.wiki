@@ -1,6 +1,6 @@
 **Obsah**
 
-* [Znalostní báze](Knowledge-base)
+* [Úvod]()
 * [G Suite](google-gsuite)
   * [Gsuite návod](gsuite-navod)
 * [MS Teams](microsoft-teams)
