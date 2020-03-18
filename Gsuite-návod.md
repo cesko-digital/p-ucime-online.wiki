@@ -1,8 +1,8 @@
 ## Úvod
 
 **Obsah**
-* [Registrace](#instalace-a-konfigurace-gsuite)
-* [Nastavení]
+* [Registrace](#registrace)
+* [Nastavení](#nastaveni)
 
 [Gsuite](https://gsuite.google.com) je sada nástrojů pro kancelářskou práci od společnosti Google. Je pravděpodobné, že některou z částí Gsuite už využíváte (Gmail pro e-mail, Calendar pro kalendář, možná sdílíte dokumenty v Google docs). Gsuite balí tyto nástroje do jednoho balíku a nabízí je organizacím pro jejich práci.
 
