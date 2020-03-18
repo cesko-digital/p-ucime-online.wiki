@@ -3,6 +3,12 @@
 **Obsah**
 * [Registrace](#registrace)
 * [Nastavení](#nastavení)
+  * [Další konfigurace](#další-konfigurace)
+  * [Nastavení z dalších aplikací](#nastavení-některých-aplikací)
+  * [Vytvoření uživatelů](#vytvoření-uživatelů)
+  * [Vytvoření skupin](#vytvoření-skupin)
+  * [Konfigurace-dns](konfigurace-dns)
+  * [Některé další možnosti nastavení](další-možnosti-nastavení)
 * [Organizace videokonference](#organizace-online-videkonference)
 * [Nahrávání videokonference](#nahrávání-videokonference)
 
