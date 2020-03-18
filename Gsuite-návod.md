@@ -108,3 +108,20 @@ Gsuite je myšleno tak, že uživatelé jsou pouze z vaší domény - mají něj
    ![configurace](images/gsuite_config_02.png)
 
 ## Organizace online videkonference
+Pokud používáte Gsuite pro celou organizaci, budete využívate službu https://meet.google.com
+
+Pokud naopak využíváte Classroom pouze na svém soukromém účtu, budete muset použít (starší, ale zatím spolehlivý) https://hangouts.google.com
+
+1. Nejlépe "místnost pro telekonferenci" založíte tak, že navštívíte Kalendář google https://calendar.google.com
+  ![kalendář](images/calendar_01.png)
+
+2. Kliknutím myši do nějakého dne můžete vytvořit novou událost a přiřadit k ní i "místo konání" (v mém případě Hangouts)
+  ![kalendář](images/calendar_02.png)
+
+3. V detailu události můžete přizvat hosty k události pomocí jejich e-mailu
+  ![kalendář](images/calendar_03.png)
+
+4. A při kliknutí na událost v kalendáři získáte odkaz (zde `Připojit ke slubě Hangouts`) který můžete dále sdílet.
+  ![kalendář](images/calendar_04.png)
+
+Všichni pozvaní dostanou e-mail s pozvánkou "na hangout" - a pokud máte Gsuite tak se vám link na videokonferenci (Meet) zobrazí v kalendáři kurzu.
