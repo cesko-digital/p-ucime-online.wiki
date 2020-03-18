@@ -95,6 +95,8 @@ Odkaz pro školy je https://gsuite.google.com/signup/edu/welcome
 19. ![Doména](images/gsuite_19.png)
    Teď musíme ověřit Googlu, že ta doména je opravdu naše. Tento krok můžete přeskočit - nebude vám fungovat online videokonfernece, ale službu classroom budete moct využívat. Doménu můžete ověřit později, až se dostanete k technikovi, který vám poradí. Tady potřebujete vašeho technika - bude vědět, co dělat. Pokud máte tak zvaný FTP přístup ke svým stránkám, můžete to zvládnout i sami.
 
+20. Další krok by pak měl být Upgrade Request viz https://youtu.be/NJsCFZnLoac
+
 ## Nastavení
 
 Gsuite je myšleno tak, že uživatelé jsou pouze z vaší domény - mají nějaký účet jako `sanda.koprnikova@moje-skola.cz` - a nidko jiný do učeben (Classrooms) přístup nemá. Zřídit účty všem se dá udělat celkem rychle z "excelovské tabulky" (POZNAMKA: doplnit link jak na to). To ale může být problém - z nějakého dovodu to nechcete nebo nemůžete dělat. V tom případě můžete zpřístupnit své kurzy uživatelům i mimo doménu - pouze musí mít přístup k nějakému účtu u Google.
@@ -107,6 +109,58 @@ Gsuite je myšleno tak, že uživatelé jsou pouze z vaší domény - mají něj
 
 3. Nastavme oboje na Any user, to znamená, že kdokoliv se může připojit a já se můžu připojit kamkoliv (ta druhá možnost je teď jedno). Pokud volíte whitelisted domény (konečný seznam několika povolených domén, ze kterých se mohou uživatelé připojovat) nastavují dole.
    ![configurace](images/gsuite_config_02.png)
+
+### Další konfigurace
+
+Po ověření domény nastavíme org. jednotky (příklad nastavení)
+
+* Ucitele
+* Zamestnanci (pro správní zaměstnance)
+* Zaci
+  * 2019 (rok nástupu do školy)
+  * 2018
+
+### Nastavení některých aplikací
+
+#### Adresář
+
+* vlevo nahoře burger menu - adresář - nastavení adresáře
+* Sdílení kontaktů - Povolit (tím bude fungovat našeptávač)
+
+## Vytvoření uživatelů
+
+Uživatele vytvořím pomocí CSV souboru (v CSV je nutno zadat cestu k org. jednotce, proto je dobré vytvořit jednoduchou strukturu.
+
+**Na co dát pozor:**
+
+* diakritika v CSV souboru (zkontrolovat na několika cvičných účtech)
+* někteří žáci mají dvě jména, domluvit se se školou na podobě emailu 
+* více stejných jmen a příjmení - kontrola v tabulce na duplicity (Excel umí v podmíněném formátování) - G tabulky přes funkci COUNTIFT a pak si setřídit
+* tvorba e-mailovách adres v G-tabulky (Excel) kdy jsou jména a příjmení s diakritikou funkce DOSADIT
+* Šablona pro tvorbu emailových adres https://docs.google.com/spreadsheets/d/13KQ8Rr4DiBfDqMQPGH998KCLHELN7fUSXXH_l5Z7Hes/edit?usp=sharing kontroluje nově i duplicity
+
+### Vytvoření skupin
+
+* Domluvit se školou na jejich podobě (napr. 1a@, ucitele@)
+* Vyvořit skupiny a v nastavení oprávnění zvolit, že číst zprávy mohou jen členové skupiny a ne celá organizace.
+* Po vytvoření skupin nahrát uživatele pomocí CSV (utf 16)
+* Šablony pro CSV jsou ke stažení přímo v admin konzoli (pokud zvolíte hromadné vytváření uživatelů nebo skupin.
+* Do automaticky vytvořené skupiny “Teacher group” vložit učitele (tím zajístíme, že mohou vytvářet kurzy v Učebně).
+
+### Konfigurace DNS
+
+V drtivé většina největší úskalí. Na malých školách se jim o DNS stará někdo zvenčí, čekejte pomalé reakční doby i v řádu dnů. Proto doporučuji se hned na úvod domluvit s vedením školy, ať zjistí přístupové údaje k DNS a předá vám je.
+
+V DNS kromě MX nastavit i DKIM a SPF. Pokud převádíte školu z Office 365, odstraňte původní SPF záznam (odkazující na Outlook), jinak vám nebudou chodit emaily např. ze Seznamu.
+
+### Další možnosti nastavení
+
+Na základkách v nižších ročnících chtějí omezit doručování (tz. emailem může žák komunikovat jen na ostatní školní účty). 
+
+**Cesta k nastavení:** `Aplikace -> G Suite -> Gmail -> Rozšířená nastavení -> Omezení doručování`
+
+**Zákaz sdílení mimo doménu:*  `Aplikace -> G Suite -> Disk Google -> Nastavení sdílení -> pro org. jednotku žáci nastavit na sdílení pouze v rámci domény`
+
 
 ## Organizace online videkonference
 Pokud používáte Gsuite pro celou organizaci, budete využívate službu https://meet.google.com
