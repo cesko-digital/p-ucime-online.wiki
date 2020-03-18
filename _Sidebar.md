@@ -1,7 +1,7 @@
-# Obsah
+**Obsah**
 
 * [Znalostní báze](Knowledge-base)
 * [G Suite](google-gsuite)
-  * [Instalace, konfigurace](gsuite-navod)
+  * [Gsuite návod](gsuite-navod)
 * [MS Teams](microsoft-teams)
 * [Otevřený Software](oss)
