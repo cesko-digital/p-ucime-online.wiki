@@ -1,4 +1,9 @@
 ## Úvod
+
+**Obsah**
+* [Registrace](#instalace-a-konfigurace-gsuite)
+* [Nastavení]
+
 [Gsuite](https://gsuite.google.com) je sada nástrojů pro kancelářskou práci od společnosti Google. Je pravděpodobné, že některou z částí Gsuite už využíváte (Gmail pro e-mail, Calendar pro kalendář, možná sdílíte dokumenty v Google docs). Gsuite balí tyto nástroje do jednoho balíku a nabízí je organizacím pro jejich práci.
 
 Funguje to tak, že nějaká firma nebo škola převede větší nebo menší část své online agendy na služby Googlu. Všichni uživatelé v rámci organizace budou mít svůj účet s koncovkou např. `nase-skola.cz`. Přihlásí se do e-mailu jako `petr.ucitel@nase-skola.cz` - a dostane známé zozhraní ze služby Gmail. V rámci organizace může s kolegy sdílet kalendář, pracovat na dokumentech. Google pro vás vytvoří privátní prostor pro spolupráci a dávám do něj svoje služby.
@@ -17,17 +22,17 @@ Všechno běží v prohlížeči - v minimální verzi se se to používat na ta
 
 **Otázka: Máme nějak nastavené e-maily a nějak nám to chodí, bojíme se přejít na Gmail/Gsuite** - Gmailu se nebojte, je to osvědčené řešení pro firmy i jednotlivce, nastavení probíhá dobře. Pokud ale přesto nechcete přejít hned s e-maily na Gmail, nemusíte.
 
-### Instalace a konfigurace Gsuite
+## Registrace
 
 Pokud jste se rozhodli používat na vaší škole Gsuite, musíte projít instalací a konfigurací
 
-#### Co potřebujete
+### Co potřebujete
 
 * Potřebujete mít k ruce někoho, kdo se vám stará o stránky a má přistup ke správě domény např. `nase-skola.cz`. Tohle opravdu potřebujete. Potřebujete ho alespoň na dálku, aby věděl co se chystá a pomohl vám. Ideálně, aby následující kroky provedl sám.
 * Potřebujete školní mobilní telefon
 * Potřebujete nějakou e-mailovou adresu pro iniciační založení
 
-#### Registrace Gsuite
+### Registrace Gsuite
 
 Odkaz pro školy je https://gsuite.google.com/signup/edu/welcome
 
@@ -87,3 +92,18 @@ Odkaz pro školy je https://gsuite.google.com/signup/edu/welcome
 
 19. ![Doména](images/gsuite_19.png)
    Teď musíme ověřit Googlu, že ta doména je opravdu naše. Tento krok můžete přeskočit - nebude vám fungovat online videokonfernece, ale službu classroom budete moct využívat. Doménu můžete ověřit později, až se dostanete k technikovi, který vám poradí. Tady potřebujete vašeho technika - bude vědět, co dělat. Pokud máte tak zvaný FTP přístup ke svým stránkám, můžete to zvládnout i sami.
+
+## Nastavení
+
+Gsuite je myšleno tak, že uživatelé jsou pouze z vaší domény - mají nějaký účet jako `sanda.koprnikova@moje-skola.cz` - a nidko jiný do učeben (Classrooms) přístup nemá. Zřídit účty všem se dá udělat celkem rychle z "excelovské tabulky" (POZNAMKA: doplnit link jak na to). To ale může být problém - z nějakého dovodu to nechcete nebo nemůžete dělat. V tom případě můžete zpřístupnit své kurzy uživatelům i mimo doménu - pouze musí mít přístup k nějakému účtu u Google.
+
+1. V Gsuite admin konzoli zadejte do horního hledání Classroom, rozklikněte první odkaz. https://admin.google.com/
+   ![configurace](images/gsuite_config_01.png)
+
+2. V Class Settings upravte možnosti kdo se může připojit.
+   ![configurace](images/gsuite_config_02.png)
+
+3. Nastavme oboje na Any user, to znamená, že kdokoliv se může připojit a já se můžu připojit kamkoliv (ta druhá možnost je teď jedno). Pokud volíte whitelisted domény (konečný seznam několika povolených domén, ze kterých se mohou uživatelé připojovat) nastavují dole.
+   ![configurace](images/gsuite_config_02.png)
+
+## Organizace online videkonference
