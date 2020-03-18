@@ -1,0 +1,97 @@
+## Úvod
+[Gsuite](https://gsuite.google.com) je sada nástrojů pro kancelářskou práci od společnosti Google. Je pravděpodobné, že některou z částí Gsuite už využíváte (Gmail pro e-mail, Calendar pro kalendář, možná sdílíte dokumenty v Google docs). Gsuite balí tyto nástroje do jednoho balíku a nabízí je organizacím pro jejich práci.
+
+Funguje to tak, že nějaká firma nebo škola převede větší nebo menší část své online agendy na služby Googlu. Všichni uživatelé v rámci organizace budou mít svůj účet s koncovkou např. `nase-skola.cz`. Přihlásí se do e-mailu jako `petr.ucitel@nase-skola.cz` - a dostane známé zozhraní ze služby Gmail. V rámci organizace může s kolegy sdílet kalendář, pracovat na dokumentech. Google pro vás vytvoří privátní prostor pro spolupráci a dávám do něj svoje služby.
+
+[Classroom](https://classroom.google.com) je jedna ze služeb Googlu, kterou možná ještě neznáte. Je to vedle e-mailu nebo kalendáře další z aplikací, která vám umožní spolupracovat ve více lidech - a tentokrát je zaměřená na práci ve třídě při vyučování. Umožní vám organizovat výuku, zvát žáky na kurzy, vypisovat testy, přejímat domácí úkoly. Funguje to skvěle a není to tak složité, jak to může vypadat.
+
+Všechno běží v prohlížeči - v minimální verzi se se to používat na tabletech. Nic se nikde neinstaluje. Potřebujete pouze moderní webový prohlížeč (Firefox, Chrome, Edge. Pozor: Internet Explorer není ani moderní, ani prohlížeč, jeho podpora byla dávno zastavena. Nepoužívejte Internet Explorer)
+
+**Otázka: Musíme mít jako škola zařízený Gsuite, abychom mohli využívat classroom** - Ne, classroom můžete docela dobře používat na svém soukromém `gmail.com` účtu. 
+
+**Otázka: Máme produkt MS Office 365, je to pro nás?** - Pokud jste s Office 365 spokojení, tak je pro vás pravděpodobně vhodnější služba [Teams](microsoft-teams)
+
+**Otázka: Slyšeli jsme o open source, není něco k dispozici?** - Je to trochu víc improvizace, ale dáse to, viz [Otevřený software](oss)
+
+**Otázka: Kolik celý ten balík stojí? Jsme chudá vesnická škola** - Gsuite pro školy je zdarma! Firmy platí minimálně $5/uživatel/měsíc (2020-03)
+
+**Otázka: Máme nějak nastavené e-maily a nějak nám to chodí, bojíme se přejít na Gmail/Gsuite** - Gmailu se nebojte, je to osvědčené řešení pro firmy i jednotlivce, nastavení probíhá dobře. Pokud ale přesto nechcete přejít hned s e-maily na Gmail, nemusíte.
+
+### Instalace a konfigurace Gsuite
+
+Pokud jste se rozhodli používat na vaší škole Gsuite, musíte projít instalací a konfigurací
+
+#### Co potřebujete
+
+* Potřebujete mít k ruce někoho, kdo se vám stará o stránky a má přistup ke správě domény např. `nase-skola.cz`. Tohle opravdu potřebujete. Potřebujete ho alespoň na dálku, aby věděl co se chystá a pomohl vám. Ideálně, aby následující kroky provedl sám.
+* Potřebujete školní mobilní telefon
+* Potřebujete nějakou e-mailovou adresu pro iniciační založení
+
+#### Registrace Gsuite
+
+Odkaz pro školy je https://gsuite.google.com/signup/edu/welcome
+
+1. ![Začátek konfigurace](images/gsuite_01.png)
+   Klikněte na tlačítko `Další` pro spuštění registrace
+
+2. ![Název školy](images/gsuite_02.png)
+   Zadejte název školy a o jaký typ školy se jedná
+
+3. ![Doména](images/gsuite_03.png)
+    Musíte vyplnit doménu školy, pokud už nějakou máte. Pokud ji nemáte, musíte ji nejprve založit. Spojte se člověkem, který se vám stará o počítače nebo se zřizovatelem.
+
+4. ![Admin účet](images/gsuite_04.png)
+   Je potřeba svázat váš administrátorský účet s telefonním číslem - použijte mobilní, můžete-li, usnadníte tak pozdější proceduru ověřování (potřebujete číst SMS).
+
+5. ![adresa](images/gsuite_05.png)
+   Zadejte fyzickou adresu
+
+6. ![Administrátor](images/gsuite_06.png)
+   Zadejte své jméno a jakoukoliv administrátorskou e-mailovou adresu. Pro administrování budete později používat jiný účet, tato adresa slouží pro první nastavení a jako záložní komunikace
+
+7. ![Doména](images/gsuite_07.png)
+   Zvolte doménu školy 
+
+8. ![Doména](images/gsuite_08.png)
+   My už doménu máme, jdeme dál. Na tomto místě máme možnost zaregistrovat úplně novou doménu. Pokud doménu nemáte, dohodněte se se svým zřizovatelem (Obcí), nebo poskytovatelem internetového připojení - bude si vědět rady. Nepotřebujete vlastní doménu (skola.cz), můžete klidně fungovat na tzv. “Subdoméně” - tedy např. skola.obec.cz
+
+9. ![Admin účet](images/gsuite_09.png)
+   Nyní vytvoříme prvního administrátorského uživatele
+
+10. ![Tipy](images/gsuite_10.png)
+   Google vám může a nemusí psát, znáte to ...
+
+11. ![Souhlas](images/gsuite_11.png)
+   Dáváte souhlas s použitím služby G Suite pro vzdělání
+
+12. ![Robot](images/gsuite_12.png)
+   Ověřte, že nejste robot
+
+13. ![Ověření](images/gsuite_13.png)
+    Máme 14 dní zkušební dobu že jste škola. Zřídili jsme "horkou linku" mezi Googlem a GUG, jsme schopni zorganizovat ověření do jednoho dne - napište. Pokračujte k nastavení
+
+14. ![První přihlášení](images/gsuite_14.png)
+  Přihlaste se pod svým novým administrátorským účtem vaší školy
+
+15. ![První přihlášení](images/gsuite_15.png)
+   Musíte se ještě ověřit pomocí SMS - zadejte telefon, který jste použili pro registraci
+
+16. ![První přihlášení](images/gsuite_16.png)
+   Zadejte kód v SMS
+
+17. ![Potvrzení](images/gsuite_17.png)
+   Opět potvrďte souhlas s podmínkami používání
+
+18. ![Potvrzení](images/gsuite_18.png)
+   Gratulujeme, máte nastaveno, jste v administrátorské konzoli. Ještě pár drobností
+
+19. ![Doména](images/gsuite_19.png)
+   Teď musíme ověřit Googlu, že ta doména je opravdu naše. Tento krok můžete přeskočit - nebude vám fungovat online videokonfernece, ale službu classroom budete moct využívat. Doménu můžete ověřit později, až se dostanete k technikovi, který vám poradí. Tady potřebujete vašeho technika - bude vědět, co dělat. Pokud máte tak zvaný FTP přístup ke svým stránkám, můžete to zvládnout i sami.
+
+
+
+
+
+
+
+
