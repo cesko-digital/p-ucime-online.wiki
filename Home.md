@@ -1,4 +1,4 @@
-[Dočasná knowledge base](https://github.com/covid19cz/p-skola-online/wiki/Knowledge_base)
+[Dočasná knowledge base](https://github.com/covid19cz/p-skola-online/wiki/)
 
 Hlavní stránka: https://ucimeonline.cz
 
