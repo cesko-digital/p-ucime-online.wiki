@@ -4,6 +4,7 @@
 * [Registrace](#registrace)
 * [Nastavení](#nastavení)
 * [Organizace videokonference](#organizace-online-videkonference)
+* [Nahrávání videokonference](#nahrávání-videokonference)
 
 [Gsuite](https://gsuite.google.com) je sada nástrojů pro kancelářskou práci od společnosti Google. Je pravděpodobné, že některou z částí Gsuite už využíváte (Gmail pro e-mail, Calendar pro kalendář, možná sdílíte dokumenty v Google docs). Gsuite balí tyto nástroje do jednoho balíku a nabízí je organizacím pro jejich práci.
 
@@ -125,3 +126,18 @@ Pokud naopak využíváte Classroom pouze na svém soukromém účtu, budete mus
   ![kalendář](images/calendar_04.png)
 
 Všichni pozvaní dostanou e-mail s pozvánkou "na hangout" - a pokud máte Gsuite tak se vám link na videokonferenci (Meet) zobrazí v kalendáři kurzu.
+
+## Nahrávání videokonference
+
+**Poznámka** Platí pouze pro Meet v Gsuite, na Hangout musíte nahrávat nějakým jiným nástrojem
+
+1. Je nutné vše nejprve povolit v Google Admin Consoli  https://admin.google.com/ 
+     ![meet](images/meet_01.png)
+
+2. Následně vybereme Meet settings
+    ![meet](images/meet_02.png)
+
+3. Zde nastavíme možnost streamovat a nahrávat
+    ![meet](images/meet_03.png)
+
+Vše se pak nastavuje v události v Google kalendáři, kdy při vytváření nové události založíte novou videokonferenci u ní pak povolíte livestream - viz část [Organizace videokonference](#organizace-online-videkonference)
