@@ -2,7 +2,7 @@
 
 ### Jak přispět
 
-1. registrujete se na github
+1. registrujete se na [GitHUB](https://github.com/)
 2. pošlete svůj github login na jachym.cepicky gmail com nebo na `slack.cesko.digital` nebo na slack `Covid19cz` - hledejte `Jáchym`
 
 Hlavní stránka: https://ucimeonline.cz
