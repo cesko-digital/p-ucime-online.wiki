@@ -21,6 +21,7 @@ Hlavní stránka: https://ucimeonline.cz
 
 * [Google a Gsuite](google-gsuite)
 * [Microsoft a Teams](microsoft-teams)
+* [Otevřený software](oss)
 * [Checklist](checklist) - co je potřeba mít pořešeno
 
 ## Pomoc s obsahem
