@@ -1,5 +1,10 @@
 [Dočasná knowledge base](https://github.com/covid19cz/p-skola-online/wiki/)
 
+Pokud chcete pomoct s editací:
+
+1. registrujete se na github
+2. pošlete svůj github login na jachym.cepicky gmail com nebo na `slack.cesko.digital` nebo na slack `Covid19cz` - hledejte `Jáchym`
+
 Hlavní stránka: https://ucimeonline.cz
 
 ![Schema zapojení](images/p-skola-online-infrastruktura.png)
