@@ -28,6 +28,8 @@ Hlavní stránka: https://ucimeonline.cz
 * [Microsoft a Teams](microsoft-teams)
 * [Otevřený software](oss)
 * [Checklist](checklist) - co je potřeba mít pořešeno
+* [Janek Wágner a jeho postřehy](wagner)
+
 
 ## Pomoc s obsahem
 * [Základní školy](zakladni-skoly)
