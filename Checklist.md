@@ -22,11 +22,11 @@
 
 Úkoly specifické pro MS Teams
 
-- [ ] Tenant vytvořen
+- [ ] Tenant vytvořen - [www.office365proskoly.cz](http://www.office365proskoly.cz)
 - [ ] Verifikovaná škola
 - [ ] Verifikované domény domena-skoly.cz a student.domena-skoly.cz
 - [ ] Povoleny Teams žákům (POZOR ve starém centru pro správu) - [Postup](https://www.klatovsky.cz/2019/11/jak-si-zapnout-teamsy-i-pro-studenty.html)
-- [ ] Vytvořeny účty pro učitele a žáky importem CSV ze školní matriky (variant jak vytvořit účty je více, pro jednoduchost uvádím jedinou) [Vzorové CSV](https://admin.microsoft.com/UserManagement/Samples/Import_User_Sample_cs.csv)
+- [ ] Vytvořeny účty pro učitele a žáky importem CSV ze školní matriky - [Vzorové CSV](https://admin.microsoft.com/UserManagement/Samples/Import_User_Sample_cs.csv)
 - [ ] Přiřazeny licence
 - [ ] Vytvořeny týmy podle tříd (třída = tým, předmět = kanál)
 - [ ] Žáci zařazeni do týmů (např. Powershellem podle CSV)
