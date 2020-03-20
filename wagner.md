@@ -24,3 +24,7 @@ mám vytvořené složky pro jednotlivé předměty, myslím, že super, protož
 ## ONLINE SETKÁNÍ SE ŽÁKY - GOOGLE MEET
 
 pošlu čas a link, kdy se taky setkáme, přihlásí se, diskutujeme, mohou si vyslechnout přednášku, komentovat, sdílím obrazovku, mohu je i vyzkoušet - **POUŽITELNÉ** (ale někteří rodiče mají v dopoledních hodinách notebooky a počítače pro sebe na home office, nebo na nich pracuji starší či mladší sourozenci, takže tito žáci jsou mimo hru. Některým se nepodařilo připojit, nefunguje jim to - maximální číslo připojených dětí v jeden moment je 16 až 18 z 24 a to s tím, že je systém přetížený, děti to vykopává pryč a oni se musí opětovně přihlásit - ach jo **TAKŽE VLASTNĚ NE 100% POUŽITELNÉ** https://www.pedagogicke.info/2020/03/daniel-cehula-moje-komunikace-s-rodici.html 
+----
+"Dnes jsem se bavila s několika maminkami, všechny se shodly v jedné věci. Je velmi nekomfortní, když každý zadává práci na doma jinam/jinak - Google Classroom, Bakaláři, Email, Edupage, atd. Důležité je, aby se daná škola v zadávání sjednotila."
+----
+Ještě jsem zaregistroval v řadě diskusí jeden relativně nebezpečný postoj k online výuce: vzhledem k tomu, že všichni žáci nemají přístup k internetu či vhodný HW, nemůžeme online výuku nasadit, protože musí být zajištěn rovný přístup ke vzdělávání. 
