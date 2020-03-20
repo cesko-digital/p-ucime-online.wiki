@@ -25,7 +25,7 @@
 - [ ] Tenant vytvořen
 - [ ] Verifikovaná škola
 - [ ] Verifikované domény domena-skoly.cz a student.domena-skoly.cz
-- [ ] Povoleny Teams žákům (ve starém centru pro správu)
+- [ ] Povoleny Teams žákům (POZOR ve starém centru pro správu) - [Postup](https://www.klatovsky.cz/2019/11/jak-si-zapnout-teamsy-i-pro-studenty.html)
 - [ ] Vytvořeny účty pro učitele a žáky importem CSV ze školní matriky (variant jak vytvořit účty je více, pro jednoduchost uvádím jedinou)
 - [ ] Přiřazeny licence
 - [ ] Vytvořeny týmy podle tříd (třída = tým, předmět = kanál)
