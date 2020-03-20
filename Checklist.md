@@ -20,6 +20,8 @@
 
 ## MS Teams 
 
+[Příručka Office 365](https://onedrive.live.com/?authkey=%21AFwHysaXtHjS3Gk&cid=D1EE7CF352204F63&id=D1EE7CF352204F63%2111112&parId=D1EE7CF352204F63%2111105&o=OneUp) od strany 17.
+
 Úkoly specifické pro MS Teams
 
 - [ ] Tenant vytvořen - [www.office365proskoly.cz](http://www.office365proskoly.cz)
