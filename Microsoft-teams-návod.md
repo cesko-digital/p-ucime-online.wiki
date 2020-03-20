@@ -82,3 +82,61 @@ _sipfederationtls._tcp.mojeeu.eu. 3600 IN SRV 100 1 5061 sipfed.online.lync.com.
 -   než začnete vytvářet účty překontrolujte, že máte k dispozici licence Education A1 pro zaměstnance školy a žáky (Fakturace – Licence)
 
 ![](images/teams/image14.png)
+
+## Správa uživatelů a skupin O365
+
+Nyní je možné provést vytvoření uživatelů (učitelů a žáků), přidělení licencí, kontrola aktivace služeb. Možnosti jak vytvořit uživatelské účty a skupiny
+
+-   ručně pomocí grafického rozhraní
+
+-   pomocí PowerShellu
+
+-   importem pomocí CSV (pouze uživatelé)
+
+-   integrací s ActiveDirectory (AzureAd Connect)
+
+Zde asi nejčastější varianta zakládání účtů do AzureAD pomocí importu CSV.
+
+### Import uživatelů pomocí CSV
+
+V portálu pro správu O365 (<https://admin.microsoft.com/AdminPortal/>) v menu vybrat Uživatelé – Aktivní uživatelé.
+
+![](images/teams/image15.png)
+
+-   import pomocí dialogu Přidat více uživatelů
+
+![](images/teams/image16.png)
+
+-   možnost stažení vzorových CSV (jen hlavička nebo i vzorová data)
+
+![](images/teams/image17.png)
+
+-   pozor při vyplňování, pokud nějaký parametr nepotřebujete, musíte nechat oddělovač
+
+-   jak využít pro identifikaci žáků ve třídách, použit nejlépe parametry Oddělní a Kancelář, identifikace třídy a oboru dle potřeby
+
+-   ukázkový soubor, který obsahuje jen nezbytně nutné informace Funkce – prázdné, Oddělení – třída, Kancelář – obor/zaměření
+
+![](images/teams/image18.png)
+
+-   v dialogu nahrát soubor CSV a provést ověření správnosti vstupu
+
+![](images/teams/image19.png)
+
+-   dále dle pokynů kliknout na Další
+
+-   v druhém kroku je provedena konfigurace účtů resp. lokalita, povolení přihlášení a přidělení licencí O365 (případně jednotlivých aplikací)
+
+![](images/teams/image20.png)
+
+-   výběrem licence se zobrazí seznam všech aplikací, které je možné ještě jednotlivě vypnout, na zvážení je Yammer ve škole (zjednodušeně školní FB)
+
+![](images/teams/image21.png)
+
+-   stačí klinout na Další, účty se začnou vytvářet o výsledku informuje dialog s možností stažení či zaslání informací o účtech
+
+-   soubor obsahuje Zobrazované jméno, login a heslo
+
+-   výsledkem jsou uživatelé v seznamu
+
+![](images/teams/image22.png)
