@@ -30,3 +30,20 @@
 - [ ] Přiřazeny licence
 - [ ] Vytvořeny týmy podle tříd (třída = tým, předmět = kanál)
 - [ ] Žáci zařazeni do týmů (např. Powershellem podle CSV)
+
+### Vzor scriptu pro zařazení žáků do tříd
+Pro zařazení žáků do tříd je použito stejné CSV jako pro import žáku do Office 365. Pro určení třídy/týmu je použit sloupec "Oddělení" (text musí odpovídat názvu týmu).
+```powershell
+# Připojení k Azure AD
+Import-Module AzureAD # Instalace modulu: Install-Module AzureAD
+$cred = Get-Credential
+Connect-AzureAD -Credential $cred
+
+# Zařazení žáků do týmů
+$users = Import-CSV "Import_User_Template_cs.csv"
+Foreach ($user in $users) { 
+    $userUPN=$user."Uživatelské jméno"
+    $groupName=$user.Oddělení
+    Add-AzureADGroupMember -RefObjectId (Get-AzureADUser -All:$True | Where { $_.UserPrincipalName -eq $userUPN }).ObjectID -ObjectId (Get-AzureADGroup | Where { $_.DisplayName -eq $groupName }).ObjectID
+}
+```
