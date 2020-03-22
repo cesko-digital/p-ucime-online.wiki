@@ -59,10 +59,13 @@ def md2gh_pages(source, target, dirs):
 
         if os.path.isfile(f) and f.endswith(".md"):
 
-            if f == "Home.md":
+            if f == "README.md":
+                target_file = "README_WIKI.markdown"
+            elif f == "Home.md":
                 target_f = "index.markdown"
             else:
                 target_f = f.replace(".md", ".markdown")
+
             process_md(
                     os.path.join(source, f),
                     os.path.join(target, target_f)
