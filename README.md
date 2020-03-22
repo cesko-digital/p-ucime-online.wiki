@@ -17,21 +17,21 @@ kroků.
 
 2. Přidat substree `p-ucime-online` repa
    ```
-   git subtree add --prefix=gh-pages https://github.com/cesko.digital/p-ucime-online.git gh-pages
+   git submodule add -b gh-pages https://github.com/cesko.digital/p-ucime-online.git
    ```
 
 3. Pustit skript, který vstupní wiki `*.md` soubory překopíruje jako výstupní
    `*.markdown` soubory (viz `wiki2gh-pages.py --help`)
 
    ```
-   python3 wiki2gh-pages.py --source . --target gh-pages/ --dirs images/
+   python3 wiki2gh-pages.py --source . --target p-ucime-online/ --dirs images/
    ```
 
-4. Nahrát změny do `gh-pages` projektové wiki
+4. Nahrát změny do `p-ucime-online` vypublikované wiki "pro lidi"
 
     ```
-    git commit -m"update 2020-02-12" gh-pages
+    cd p-ucime-online
+    git commit -m"update 2020-02-12" -a
     git push
-    git subtree push --prefix gh-pages ssh://git@github.com/cesko-digital/p-ucime-online.git gh-page
     ```
 
