@@ -15,8 +15,8 @@
 Úkoly specifické pro G Suite
 
 - [ ] Ověřená doména
-- [ ] Urchlení verifikace školy [Tabulka](https://docs.google.com/spreadsheets/d/1Q5bnXPTSh9lTvxt1PBqwfwXyozlcINBTyuTV8BwWQ80/edit#gid=0)
-- [ ] ...
+- [ ] Urychlení verifikace školy [Tabulka](https://docs.google.com/spreadsheets/d/1Q5bnXPTSh9lTvxt1PBqwfwXyozlcINBTyuTV8BwWQ80/edit#gid=0)
+- [ ] Import uživatel 
 
 ## MS Teams 
 
