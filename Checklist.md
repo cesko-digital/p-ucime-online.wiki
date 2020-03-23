@@ -21,6 +21,7 @@
 - [ ] Skupiny dle tříd 
 - [ ] Nastavení sdílení adresáře
 - [ ] Omezení komunikace na doménu u žáků do 13 let
+- [ ] Povolení nahrávání a streamu u Hangouts Meet 
 - [ ] ...
 
 ## MS Teams 
