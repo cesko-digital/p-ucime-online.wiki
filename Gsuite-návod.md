@@ -30,6 +30,8 @@ Všechno běží v prohlížeči - v minimální verzi se se to používat na ta
 
 **Otázka: Máme nějak nastavené e-maily a nějak nám to chodí, bojíme se přejít na Gmail/Gsuite** - Gmailu se nebojte, je to osvědčené řešení pro firmy i jednotlivce, nastavení probíhá dobře. Pokud ale přesto nechcete přejít hned s e-maily na Gmail, nemusíte.
 
+**Otázka: Mám již G-Suite v programu nezisková organizace/non-profit, mohu použít i pro školu?** - Rozdíl mezi non-profit a education je pouze v tom, že G-Suite for Education umožňuje přidávat i uživatele mladší 18-ti let. Pokud si nastaví uživatel v non-profit programu věk nižší než 18 let, Google účet automaticky zablokuje a nelze ho do budoucna obnovit.
+
 ## Registrace
 
 Pokud jste se rozhodli používat na vaší škole Gsuite, musíte projít instalací a konfigurací
