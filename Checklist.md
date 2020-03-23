@@ -16,6 +16,7 @@
 
 - [ ] Ověřená doména
 - [ ] Urychlení verifikace školy [Tabulka](https://docs.google.com/spreadsheets/d/1Q5bnXPTSh9lTvxt1PBqwfwXyozlcINBTyuTV8BwWQ80/edit#gid=0)
+- [ ] Pokud se mění MX, tak nastavení SPF, DKIM, DMARC
 - [ ] Import uživatel [Tabulka](https://docs.google.com/spreadsheets/d/13KQ8Rr4DiBfDqMQPGH998KCLHELN7fUSXXH_l5Z7Hes/copy) pro vytvoření uživatel a csv pro import. Stačí doplnit doménu a jména uživatel.
 - [ ] Organizační složky - Učitelé|Žáci|Zaměstnanci
 - [ ] Skupiny dle tříd 
