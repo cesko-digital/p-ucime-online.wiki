@@ -20,6 +20,7 @@
 - [ ] Organizační složky - Učitelé|Žáci|Zaměstnanci
 - [ ] Skupiny dle tříd 
 - [ ] Nastavení sdílení adresáře
+- [ ] Omezení komunikace na doménu u žáků do 13 let
 - [ ] ...
 
 ## MS Teams 
