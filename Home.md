@@ -1,4 +1,4 @@
-[Dočasná knowledge base](https://github.com/covid19cz/p-skola-online/wiki/)
+[Dočasná knowledge base](https://github.com/cesko-digital/p-ucime-onlin/wiki/)
 
 ### Jak přispět
 
