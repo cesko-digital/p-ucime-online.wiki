@@ -1,4 +1,4 @@
-[Dočasná knowledge base](https://github.com/cesko-digital/p-ucime-onlin/wiki/)
+[Projektová Knowledge base](https://github.com/cesko-digital/p-ucime-onlin/wiki/)
 
 ### Jak přispět
 
