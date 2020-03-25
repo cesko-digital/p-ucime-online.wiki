@@ -1,5 +1,5 @@
-[Projektová Knowledge base](https://github.com/cesko-digital/p-ucime-onlin/wiki/)
-[Hlavní stránka](https://ucimeonline.cz)
+* [Projektová Knowledge base](https://github.com/cesko-digital/p-ucime-onlin/wiki/)
+* [Hlavní stránka](https://ucimeonline.cz)
 
 
 ### Jak přispět
