@@ -202,4 +202,6 @@ Všichni pozvaní dostanou e-mail s pozvánkou "na hangout" - a pokud máte Gsui
 3. Zde nastavíme možnost streamovat a nahrávat
     ![meet](images/meet_03.png)
 
+[Videonávod, jak zapnout nahrávání a stream pro Hangouts Meet](https://www.loom.com/share/39b9a87b97a248f4963b4a59a88b2b9a)
+
 Vše se pak nastavuje v události v Google kalendáři, kdy při vytváření nové události založíte novou videokonferenci u ní pak povolíte livestream - viz část [Organizace videokonference](#organizace-online-videkonference)
