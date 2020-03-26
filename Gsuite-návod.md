@@ -20,7 +20,7 @@ Funguje to tak, že nějaká firma nebo škola převede větší nebo menší č
 
 Všechno běží v prohlížeči - v minimální verzi se se to používat na tabletech. Nic se nikde neinstaluje. Potřebujete pouze moderní webový prohlížeč (Firefox, Chrome, Edge. Pozor: Internet Explorer není ani moderní, ani prohlížeč, jeho podpora byla dávno zastavena. Nepoužívejte Internet Explorer)
 
-**Otázka: Musíme mít jako škola zařízený Gsuite, abychom mohli využívat classroom** - Ne, classroom můžete docela dobře používat na svém soukromém `gmail.com` účtu. 
+**Otázka: Musíme mít jako škola zařízený Gsuite, abychom mohli využívat classroom** - Ne, classroom můžete docela dobře používat na svém soukromém `gmail.com` účtu, ale pozor, uživatelé různých verzí G Suite mohou mít omezené možnosti interakce s uživateli, kteří jsou v jiné organizaci (nebo mají jiný název domény) Jednotlivé případy jsou popsány zde: [Účast v kurzu z jiných typů účtů a jiných domén](https://docs.google.com/document/d/1teQJYGC_GYP2SltIwkMn7b1cQCa4cOPNlI1IU5kR3SI/edit?usp=sharing)
 
 **Otázka: Máme produkt MS Office 365, je to pro nás?** - Pokud jste s Office 365 spokojení, tak je pro vás pravděpodobně vhodnější služba [Teams](microsoft-teams)
 
