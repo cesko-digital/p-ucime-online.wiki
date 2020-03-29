@@ -6,7 +6,7 @@ Cíl: Škola, ideálně včetně e-mailů, přejde se svoji doménou např. `sko
 * [Video tutoriály od GUG](https://growwithgoogle.cz/proskoly) názorné video návody přímo od zdroje
 * ~~[Instalace Gsuite](https://docs.google.com/document/d/1k2AuyqR_YWwGbQocFw29PQL2XYzS96KtYQQkhVfZ_3A/edit#heading=h.l1sfpcwq69oj) (Google docs)~~ (převedeno do [Gsuite návod](gsuite-navod))
 * ~~[Nastavení Gsuite](https://docs.google.com/document/d/1XgZJCyfEtt-Mh2X_eca_fQN82LY_FUWRzlFQmHyPTk8/edit) (Google docs)~~ (převedeno do [Gsuite návod](gsuite-navod))
-* [Tabulka pro rychlé ověření](https://docs.google.com/spreadsheets/d/1Q5bnXPTSh9lTvxt1PBqwfwXyozlcINBTyuTV8BwWQ80/edit#gid=0) - přidávejte školy, u kterých potřebujete urgentní ověření na straně Googlu
+* [Tabulka pro rychlé ověření](https://docs.google.com/spreadsheets/d/1Q5bnXPTSh9lTvxt1PBqwfwXyozlcINBTyuTV8BwWQ80/edit#gid=0) - přidávejte školy, u kterých potřebujete urgentní ověření na straně Googlu. Pokud dojde k expiraci (např. prože Google nereaguje), administrátor si musi přes chat v admin konzoli požádat o prodloužení trialu, je to okamžité řešení. 
 * [Návod na prodloužení zkušební verze](https://github.com/cesko-digital/p-ucime-online/wiki/GSFE-prodlou%C5%BEen%C3%AD-trialu) - pokud trial skončí, než je účet upgradován, účty se zablokují.
 
 **POZNÁMKA:** tyto dva dokumenty se nejspíš budou mergovat do jednoho
