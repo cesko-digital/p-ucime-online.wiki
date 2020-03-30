@@ -5,3 +5,7 @@
 
 * [Autocont](https://www.autocont.cz/ankety/odprodej-hardware)
 * [Mirronet](https://www.mironet.cz/info/o-nas/podporujeme/mironet-zajisti-1000-pocitacu-rodinam-s-detmi-v-nouzi+kc202/)
+
+## Konektivita
+
+E 404 - Not found
