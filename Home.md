@@ -31,6 +31,7 @@ Hlavní stránka: https://ucimeonline.cz
 * [Otevřený software](oss)
 * [Checklist](checklist) - co je potřeba mít pořešeno
 * [Janek Wágner a jeho postřehy](wagner)
+* [Hardware do škol](hardware)
 
 
 ## Pomoc s obsahem
