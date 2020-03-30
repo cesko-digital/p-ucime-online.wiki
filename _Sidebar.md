@@ -6,3 +6,4 @@
 * [MS Teams](microsoft-teams)
   * [MS Teams návod](microsoft-teams-návod)
 * [Otevřený Software](oss)
+* [Hardware](hardware)
