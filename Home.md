@@ -26,13 +26,20 @@ Hlavní stránka: https://www.ucimeonline.cz
 
 ## Technická pomoc
 
+### Technologické platformy
 * [Google a Gsuite](google-gsuite)
 * [Microsoft a Teams](microsoft-teams)
 * [Cisco a Webex](https://iotlaborator.gitbook.io/online-vyuka/) (vede na externí zdroj)
 * [Otevřený software](oss)
+
+### Hardware
+
+* [Hardware do škol](hardware)
+
+### Další
 * [Checklist](checklist) - co je potřeba mít pořešeno
 * [Janek Wágner a jeho postřehy](wagner)
-* [Hardware do škol](hardware)
+
 
 
 ## Pomoc s obsahem
