@@ -28,6 +28,7 @@ Hlavní stránka: https://www.ucimeonline.cz
 
 * [Google a Gsuite](google-gsuite)
 * [Microsoft a Teams](microsoft-teams)
+* [Cisco a Webex](https://iotlaborator.gitbook.io/online-vyuka/) (vede na externí zdroj)
 * [Otevřený software](oss)
 * [Checklist](checklist) - co je potřeba mít pořešeno
 * [Janek Wágner a jeho postřehy](wagner)
