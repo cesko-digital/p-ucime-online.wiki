@@ -13,7 +13,7 @@ Cíl: Škola, ideálně včetně e-mailů, přejde se svoji doménou např. `sko
 
 ## Webináře české Google User Group (GUG.cz)
 
-* [Pomáháme online #1 - Diskuze o práci na dálku a použitelných technologiích](https://www.youtube.com/watch?v=y4f6F2eufQw) (aktualizováno 2020-03-17 18:30)
+* [Pomáháme online #1 - Diskuze o práci na dálku a použitelných technologiích](https://www.youtube.com/watch?v=RNwgW9NK6X0) (aktualizováno 2020-05-05 20:43)
 * [GUG Pomáhá Online #2 - Google nástroje pro práci na dálku + speciál se šitím roušek](https://www.youtube.com/watch?v=1DVGsSOK1T8)
 
 ## Google služby na soukromém účtu učitele
