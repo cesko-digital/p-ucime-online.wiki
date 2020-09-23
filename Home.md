@@ -12,7 +12,7 @@ Hlavní stránka: https://www.ucimeonline.cz
 ![Schema zapojení](images/p-skola-online-infrastruktura.png)
 
 ## Komunikace dobrovolníků
-* Slack [cesko.digital](https://slack.cesko.digital/), kanály ~~`#p-skola-online`~~ -> `p-ucime-online` a `#p-skola-online-gug`
+* Slack [cesko.digital](https://slack.cesko.digital/), kanály `p-ucime-online` a `#p-ucime-online-poptavky`
 * [Trello](https://trello.com/b/EgJhLNgr/u%C4%8D%C3%ADme-online-popt%C3%A1vky)
 * [Motivační dopis ředitelům a zřizovatelům](https://docs.google.com/document/d/12e-mpfJgZnIIj0nevU0Lok0A2TGfZAFNQM0Cg34haOM/edit) (v procesu)
 * [Dobrovolnické workflow](Workflow)
