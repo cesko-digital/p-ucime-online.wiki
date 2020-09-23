@@ -21,7 +21,7 @@ Hlavní stránka: https://www.ucimeonline.cz
 
 * [Formulář pro registraci nové školy](https://docs.google.com/forms/d/e/1FAIpQLSfEF7WHQkDQwUUsq9r2guErr6Jf_r7tqJIdEf7C0FAKVEp2-A/viewform?hl=cz)
 * [Dashboard s přehledem stavu](https://docs.google.com/forms/d/1rYHC0T9QhuKZcXgL65qdIFgWi0w9gMurmms1XwSyI-s/viewform?hl=cz&edit_requested=true)
-* Přebírání ticketů: Slack [cesko.digital](https://slack.cesko.digital/), kanál `#p-skola-online-gug`
+* Přebírání ticketů: [Trello](https://trello.com/b/EgJhLNgr/u%C4%8D%C3%ADme-online-popt%C3%A1vky)
 
 ## Technická pomoc
 
